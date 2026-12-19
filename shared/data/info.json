@@ -1,0 +1,73 @@
+{
+  "longitude": -119.74100659999999,
+  "input_id": "48f98cb7-6f58-4882-9724-5d6d412eba8b",
+  "link": "https://www.google.com/maps/place/Sutherland+Construction/data=!4m7!3m6!1s0x80945f0712fc504f:0xf8f417591c8d0028!8m2!3d36.7231034!4d-119.7410066!16s%2Fg%2F11twq3h0br!19sChIJT1D8EgdflIARKACNHFkX9Pg?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17938988887222059048",
+  "title": "Sutherland Construction",
+  "categories": [
+    "Contractor"
+  ],
+  "category": "Contractor",
+  "address": "2006 S Sierra Vista Ave, Fresno, CA 93702",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 720-4008",
+  "plus_code": "P7F5+6H Fresno, California",
+  "review_count": 0,
+  "review_rating": 0,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "latitude": 36.7231034,
+  "longtitude": -119.74100659999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wIsMVT7QNg2eHelf1G7LEg&cb_client=search.gws-prod.grass&w=408&h=240&yaw=270.1335&pitch=0&thumbfov=100",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945f0712fc504f:0xf8f417591c8d0028",
+  "street_view_url": "",
+  "place_id": "ChIJT1D8EgdflIARKACNHFkX9Pg",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "",
+    "name": "Sutherland Construction (Owner)",
+    "link": ""
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "2006 S Sierra Vista Ave",
+    "city": "Fresno",
+    "postal_code": "93702",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [],
+  "user_reviews_extended": null,
+  "emails": null
+}
